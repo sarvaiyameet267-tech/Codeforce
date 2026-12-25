@@ -6,19 +6,21 @@
 
 | Total Problems | Topics |
 |---|---|
-| 16 | 7 |
+| 31 | 9 |
 
 ---
 
 ## 📂 Topic-Wise Problems
 
 - [bitmasks](#bitmasks) (1)
-- [brute force](#brute-force) (4)
-- [greedy](#greedy) (2)
-- [implementation](#implementation) (10)
-- [math](#math) (7)
-- [sortings](#sortings) (1)
-- [strings](#strings) (4)
+- [brute force](#brute-force) (7)
+- [dp](#dp) (1)
+- [greedy](#greedy) (5)
+- [implementation](#implementation) (20)
+- [math](#math) (11)
+- [number theory](#number-theory) (1)
+- [sortings](#sortings) (4)
+- [strings](#strings) (8)
 
 ---
 
@@ -33,30 +35,52 @@
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
 | 4A | [Watermelon](https://codeforces.com/contest/4/problem/A) | 800 | [Python 3](https://github.com/sarvaiyameet267-tech/Codeforce/blob/HEAD/4/A%20-%20Watermelon/solution.py) |
+| 122A | [Lucky Division](https://codeforces.com/contest/122/problem/A) | 1000 | [PyPy 3](https://github.com/sarvaiyameet267-tech/Codeforce/blob/HEAD/122/A%20-%20Lucky%20Division/solution.txt) |
 | 236A | [Boy or Girl](https://codeforces.com/contest/236/problem/A) | 800 | [Python 3](https://github.com/sarvaiyameet267-tech/Codeforce/blob/HEAD/236/A%20-%20Boy%20or%20Girl/solution.py) |
+| 479A | [Expression](https://codeforces.com/contest/479/problem/A) | 1000 | [Python 3](https://github.com/sarvaiyameet267-tech/Codeforce/blob/HEAD/479/A%20-%20Expression/solution.py) |
 | 546A | [Soldier and Bananas](https://codeforces.com/contest/546/problem/A) | 800 | [PyPy 3](https://github.com/sarvaiyameet267-tech/Codeforce/blob/HEAD/546/A%20-%20Soldier%20and%20Bananas/solution.txt) |
+| 580A | [Kefa and First Steps](https://codeforces.com/contest/580/problem/A) | 900 | [PyPy 3](https://github.com/sarvaiyameet267-tech/Codeforce/blob/HEAD/580/A%20-%20Kefa%20and%20First%20Steps/solution.txt) |
 | 1703A | [YES or YES?](https://codeforces.com/contest/1703/problem/A) | 800 | [PyPy 3](https://github.com/sarvaiyameet267-tech/Codeforce/blob/HEAD/1703/A%20-%20YES%20or%20YES%3F/solution.txt) |
+
+### dp
+
+| # | Problem | Difficulty | Solution |
+|---|---------|------------|----------|
+| 580A | [Kefa and First Steps](https://codeforces.com/contest/580/problem/A) | 900 | [PyPy 3](https://github.com/sarvaiyameet267-tech/Codeforce/blob/HEAD/580/A%20-%20Kefa%20and%20First%20Steps/solution.txt) |
 
 ### greedy
 
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
 | 50A | [Domino piling](https://codeforces.com/contest/50/problem/A) | 800 | [PyPy 3](https://github.com/sarvaiyameet267-tech/Codeforce/blob/HEAD/50/A%20-%20Domino%20piling/solution.txt) |
+| 339A | [Helpful Maths](https://codeforces.com/contest/339/problem/A) | 800 | [Python 3](https://github.com/sarvaiyameet267-tech/Codeforce/blob/HEAD/339/A%20-%20Helpful%20Maths/solution.py) |
+| 405A | [Gravity Flip](https://codeforces.com/contest/405/problem/A) | 900 | [PyPy 3](https://github.com/sarvaiyameet267-tech/Codeforce/blob/HEAD/405/A%20-%20Gravity%20Flip/solution.txt) |
+| 1360A | [Minimal Square](https://codeforces.com/contest/1360/problem/A) | 800 | [Python 3](https://github.com/sarvaiyameet267-tech/Codeforce/blob/HEAD/1360/A%20-%20Minimal%20Square/solution.py) |
 | 2269A | [SauSaGe Bank](https://codeforces.com/contest/2269/problem/A) | 800 | [PyPy 3](https://github.com/sarvaiyameet267-tech/Codeforce/blob/HEAD/2269/A%20-%20SauSaGe%20Bank/solution.txt) |
 
 ### implementation
 
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
+| 41A | [Translation](https://codeforces.com/contest/41/problem/A) | 800 | [PyPy 3](https://github.com/sarvaiyameet267-tech/Codeforce/blob/HEAD/41/A%20-%20Translation/solution.txt) |
 | 110A | [Nearly Lucky Number](https://codeforces.com/contest/110/problem/A) | 800 | [PyPy 3](https://github.com/sarvaiyameet267-tech/Codeforce/blob/HEAD/110/A%20-%20Nearly%20Lucky%20Number/solution.txt) |
 | 112A | [Petya and Strings](https://codeforces.com/contest/112/problem/A) | 800 | [PyPy 3](https://github.com/sarvaiyameet267-tech/Codeforce/blob/HEAD/112/A%20-%20Petya%20and%20Strings/solution.txt) |
+| 141A | [Amusing Joke](https://codeforces.com/contest/141/problem/A) | 800 | [PyPy 3](https://github.com/sarvaiyameet267-tech/Codeforce/blob/HEAD/141/A%20-%20Amusing%20Joke/solution.txt) |
 | 236A | [Boy or Girl](https://codeforces.com/contest/236/problem/A) | 800 | [Python 3](https://github.com/sarvaiyameet267-tech/Codeforce/blob/HEAD/236/A%20-%20Boy%20or%20Girl/solution.py) |
 | 282A | [Bit++](https://codeforces.com/contest/282/problem/A) | 800 | [PyPy 3](https://github.com/sarvaiyameet267-tech/Codeforce/blob/HEAD/282/A%20-%20Bit%2B%2B/solution.txt) |
+| 339A | [Helpful Maths](https://codeforces.com/contest/339/problem/A) | 800 | [Python 3](https://github.com/sarvaiyameet267-tech/Codeforce/blob/HEAD/339/A%20-%20Helpful%20Maths/solution.py) |
+| 405A | [Gravity Flip](https://codeforces.com/contest/405/problem/A) | 900 | [PyPy 3](https://github.com/sarvaiyameet267-tech/Codeforce/blob/HEAD/405/A%20-%20Gravity%20Flip/solution.txt) |
 | 486A | [Calculating Function](https://codeforces.com/contest/486/problem/A) | 800 | [PyPy 3](https://github.com/sarvaiyameet267-tech/Codeforce/blob/HEAD/486/A%20-%20Calculating%20Function/solution.txt) |
+| 510A | [Fox And Snake](https://codeforces.com/contest/510/problem/A) | 800 | [PyPy 3](https://github.com/sarvaiyameet267-tech/Codeforce/blob/HEAD/510/A%20-%20Fox%20And%20Snake/solution.txt) |
 | 546A | [Soldier and Bananas](https://codeforces.com/contest/546/problem/A) | 800 | [PyPy 3](https://github.com/sarvaiyameet267-tech/Codeforce/blob/HEAD/546/A%20-%20Soldier%20and%20Bananas/solution.txt) |
+| 580A | [Kefa and First Steps](https://codeforces.com/contest/580/problem/A) | 900 | [PyPy 3](https://github.com/sarvaiyameet267-tech/Codeforce/blob/HEAD/580/A%20-%20Kefa%20and%20First%20Steps/solution.txt) |
+| 977A | [Wrong Subtraction](https://codeforces.com/contest/977/problem/A) | 800 | [PyPy 3](https://github.com/sarvaiyameet267-tech/Codeforce/blob/HEAD/977/A%20-%20Wrong%20Subtraction/solution.txt) |
 | 1030A | [In Search of an Easy Problem](https://codeforces.com/contest/1030/problem/A) | 800 | [PyPy 3](https://github.com/sarvaiyameet267-tech/Codeforce/blob/HEAD/1030/A%20-%20In%20Search%20of%20an%20Easy%20Problem/solution.txt) |
 | 1703A | [YES or YES?](https://codeforces.com/contest/1703/problem/A) | 800 | [PyPy 3](https://github.com/sarvaiyameet267-tech/Codeforce/blob/HEAD/1703/A%20-%20YES%20or%20YES%3F/solution.txt) |
+| 1742A | [Sum](https://codeforces.com/contest/1742/problem/A) | 800 | [PyPy 3](https://github.com/sarvaiyameet267-tech/Codeforce/blob/HEAD/1742/A%20-%20Sum/solution.txt) |
 | 1760A | [Medium Number](https://codeforces.com/contest/1760/problem/A) | 800 | [PyPy 3](https://github.com/sarvaiyameet267-tech/Codeforce/blob/HEAD/1760/A%20-%20Medium%20Number/solution.txt) |
+| 1791A | [Codeforces Checking](https://codeforces.com/contest/1791/problem/A) | 800 | [Python 3](https://github.com/sarvaiyameet267-tech/Codeforce/blob/HEAD/1791/A%20-%20Codeforces%20Checking/solution.py) |
+| 1807A | [Plus or Minus](https://codeforces.com/contest/1807/problem/A) | 800 | [PyPy 3](https://github.com/sarvaiyameet267-tech/Codeforce/blob/HEAD/1807/A%20-%20Plus%20or%20Minus/solution.txt) |
 | 1915A | [Odd One Out](https://codeforces.com/contest/1915/problem/A) | 800 | [PyPy 3](https://github.com/sarvaiyameet267-tech/Codeforce/blob/HEAD/1915/A%20-%20Odd%20One%20Out/solution.txt) |
 
 ### math
@@ -66,25 +90,42 @@
 | 1A | [Theatre Square](https://codeforces.com/contest/1/problem/A) | 1000 | [PyPy 3](https://github.com/sarvaiyameet267-tech/Codeforce/blob/HEAD/1/A%20-%20Theatre%20Square/solution.txt) |
 | 4A | [Watermelon](https://codeforces.com/contest/4/problem/A) | 800 | [Python 3](https://github.com/sarvaiyameet267-tech/Codeforce/blob/HEAD/4/A%20-%20Watermelon/solution.py) |
 | 50A | [Domino piling](https://codeforces.com/contest/50/problem/A) | 800 | [PyPy 3](https://github.com/sarvaiyameet267-tech/Codeforce/blob/HEAD/50/A%20-%20Domino%20piling/solution.txt) |
+| 479A | [Expression](https://codeforces.com/contest/479/problem/A) | 1000 | [Python 3](https://github.com/sarvaiyameet267-tech/Codeforce/blob/HEAD/479/A%20-%20Expression/solution.py) |
 | 486A | [Calculating Function](https://codeforces.com/contest/486/problem/A) | 800 | [PyPy 3](https://github.com/sarvaiyameet267-tech/Codeforce/blob/HEAD/486/A%20-%20Calculating%20Function/solution.txt) |
 | 546A | [Soldier and Bananas](https://codeforces.com/contest/546/problem/A) | 800 | [PyPy 3](https://github.com/sarvaiyameet267-tech/Codeforce/blob/HEAD/546/A%20-%20Soldier%20and%20Bananas/solution.txt) |
 | 617A | [Elephant](https://codeforces.com/contest/617/problem/A) | 800 | [Python 3](https://github.com/sarvaiyameet267-tech/Codeforce/blob/HEAD/617/A%20-%20Elephant/solution.py) |
+| 1154A | [Restoring Three Numbers](https://codeforces.com/contest/1154/problem/A) | 800 | [PyPy 3](https://github.com/sarvaiyameet267-tech/Codeforce/blob/HEAD/1154/A%20-%20Restoring%20Three%20Numbers/solution.txt) |
+| 1360A | [Minimal Square](https://codeforces.com/contest/1360/problem/A) | 800 | [Python 3](https://github.com/sarvaiyameet267-tech/Codeforce/blob/HEAD/1360/A%20-%20Minimal%20Square/solution.py) |
+| 1955A | [Yogurt Sale](https://codeforces.com/contest/1955/problem/A) | 800 | [PyPy 3](https://github.com/sarvaiyameet267-tech/Codeforce/blob/HEAD/1955/A%20-%20Yogurt%20Sale/solution.txt) |
 | 2269A | [SauSaGe Bank](https://codeforces.com/contest/2269/problem/A) | 800 | [PyPy 3](https://github.com/sarvaiyameet267-tech/Codeforce/blob/HEAD/2269/A%20-%20SauSaGe%20Bank/solution.txt) |
+
+### number theory
+
+| # | Problem | Difficulty | Solution |
+|---|---------|------------|----------|
+| 122A | [Lucky Division](https://codeforces.com/contest/122/problem/A) | 1000 | [PyPy 3](https://github.com/sarvaiyameet267-tech/Codeforce/blob/HEAD/122/A%20-%20Lucky%20Division/solution.txt) |
 
 ### sortings
 
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
+| 141A | [Amusing Joke](https://codeforces.com/contest/141/problem/A) | 800 | [PyPy 3](https://github.com/sarvaiyameet267-tech/Codeforce/blob/HEAD/141/A%20-%20Amusing%20Joke/solution.txt) |
+| 339A | [Helpful Maths](https://codeforces.com/contest/339/problem/A) | 800 | [Python 3](https://github.com/sarvaiyameet267-tech/Codeforce/blob/HEAD/339/A%20-%20Helpful%20Maths/solution.py) |
+| 405A | [Gravity Flip](https://codeforces.com/contest/405/problem/A) | 900 | [PyPy 3](https://github.com/sarvaiyameet267-tech/Codeforce/blob/HEAD/405/A%20-%20Gravity%20Flip/solution.txt) |
 | 1760A | [Medium Number](https://codeforces.com/contest/1760/problem/A) | 800 | [PyPy 3](https://github.com/sarvaiyameet267-tech/Codeforce/blob/HEAD/1760/A%20-%20Medium%20Number/solution.txt) |
 
 ### strings
 
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
+| 41A | [Translation](https://codeforces.com/contest/41/problem/A) | 800 | [PyPy 3](https://github.com/sarvaiyameet267-tech/Codeforce/blob/HEAD/41/A%20-%20Translation/solution.txt) |
 | 71A | [Way Too Long Words](https://codeforces.com/contest/71/problem/A) | 800 | [Python 3](https://github.com/sarvaiyameet267-tech/Codeforce/blob/HEAD/71/A%20-%20Way%20Too%20Long%20Words/solution.py) |
 | 112A | [Petya and Strings](https://codeforces.com/contest/112/problem/A) | 800 | [PyPy 3](https://github.com/sarvaiyameet267-tech/Codeforce/blob/HEAD/112/A%20-%20Petya%20and%20Strings/solution.txt) |
+| 141A | [Amusing Joke](https://codeforces.com/contest/141/problem/A) | 800 | [PyPy 3](https://github.com/sarvaiyameet267-tech/Codeforce/blob/HEAD/141/A%20-%20Amusing%20Joke/solution.txt) |
 | 236A | [Boy or Girl](https://codeforces.com/contest/236/problem/A) | 800 | [Python 3](https://github.com/sarvaiyameet267-tech/Codeforce/blob/HEAD/236/A%20-%20Boy%20or%20Girl/solution.py) |
+| 339A | [Helpful Maths](https://codeforces.com/contest/339/problem/A) | 800 | [Python 3](https://github.com/sarvaiyameet267-tech/Codeforce/blob/HEAD/339/A%20-%20Helpful%20Maths/solution.py) |
 | 1703A | [YES or YES?](https://codeforces.com/contest/1703/problem/A) | 800 | [PyPy 3](https://github.com/sarvaiyameet267-tech/Codeforce/blob/HEAD/1703/A%20-%20YES%20or%20YES%3F/solution.txt) |
+| 1791A | [Codeforces Checking](https://codeforces.com/contest/1791/problem/A) | 800 | [Python 3](https://github.com/sarvaiyameet267-tech/Codeforce/blob/HEAD/1791/A%20-%20Codeforces%20Checking/solution.py) |
 
 ---
 
