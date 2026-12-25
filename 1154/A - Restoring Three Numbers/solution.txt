@@ -1,0 +1,4 @@
+nums = list(map(int, input().split()))
+t = max(nums)
+result = [t - x for x in nums if t - x > 0]
+print(*result)
