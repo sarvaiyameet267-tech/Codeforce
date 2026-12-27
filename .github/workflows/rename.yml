@@ -1,0 +1,14 @@
+name: Rename txt to py
+on: [push]
+jobs:
+  rename:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          find . -name "*.txt" -exec sh -c 'git mv "$1" "${1%.txt}.py"' _ {} \;
+          git config user.name "github-actions"
+          git config user.email "github-actions@github.com"
+          git diff --cached --quiet || (git commit -m "Rename .txt to .py" && git push)
