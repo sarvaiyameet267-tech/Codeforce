@@ -6,7 +6,7 @@
 
 | Total Problems | Topics |
 |---|---|
-| 56 | 11 |
+| 57 | 11 |
 
 ---
 
@@ -18,11 +18,11 @@
 - [constructive algorithms](#constructive-algorithms) (2)
 - [dp](#dp) (2)
 - [greedy](#greedy) (10)
-- [implementation](#implementation) (34)
+- [implementation](#implementation) (35)
 - [math](#math) (21)
 - [number theory](#number-theory) (3)
 - [sortings](#sortings) (6)
-- [strings](#strings) (12)
+- [strings](#strings) (13)
 
 ---
 
@@ -86,6 +86,7 @@
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
 | 41A | [Translation](https://codeforces.com/contest/41/problem/A) | 800 | [PyPy 3](https://github.com/sarvaiyameet267-tech/Codeforce/blob/HEAD/41/A%20-%20Translation/solution.txt) |
+| 96A | [Football](https://codeforces.com/contest/96/problem/A) | 900 | [PyPy 3](https://github.com/sarvaiyameet267-tech/Codeforce/blob/HEAD/96/A%20-%20Football/solution.txt) |
 | 110A | [Nearly Lucky Number](https://codeforces.com/contest/110/problem/A) | 800 | [PyPy 3](https://github.com/sarvaiyameet267-tech/Codeforce/blob/HEAD/110/A%20-%20Nearly%20Lucky%20Number/solution.txt) |
 | 112A | [Petya and Strings](https://codeforces.com/contest/112/problem/A) | 800 | [PyPy 3](https://github.com/sarvaiyameet267-tech/Codeforce/blob/HEAD/112/A%20-%20Petya%20and%20Strings/solution.txt) |
 | 118A | [String Task](https://codeforces.com/contest/118/problem/A) | 1000 | [PyPy 3](https://github.com/sarvaiyameet267-tech/Codeforce/blob/HEAD/118/A%20-%20String%20Task/solution.txt) |
@@ -172,6 +173,7 @@
 | 41A | [Translation](https://codeforces.com/contest/41/problem/A) | 800 | [PyPy 3](https://github.com/sarvaiyameet267-tech/Codeforce/blob/HEAD/41/A%20-%20Translation/solution.txt) |
 | 58A | [Chat room](https://codeforces.com/contest/58/problem/A) | 1000 | [PyPy 3](https://github.com/sarvaiyameet267-tech/Codeforce/blob/HEAD/58/A%20-%20Chat%20room/solution.txt) |
 | 71A | [Way Too Long Words](https://codeforces.com/contest/71/problem/A) | 800 | [Python 3](https://github.com/sarvaiyameet267-tech/Codeforce/blob/HEAD/71/A%20-%20Way%20Too%20Long%20Words/solution.py) |
+| 96A | [Football](https://codeforces.com/contest/96/problem/A) | 900 | [PyPy 3](https://github.com/sarvaiyameet267-tech/Codeforce/blob/HEAD/96/A%20-%20Football/solution.txt) |
 | 112A | [Petya and Strings](https://codeforces.com/contest/112/problem/A) | 800 | [PyPy 3](https://github.com/sarvaiyameet267-tech/Codeforce/blob/HEAD/112/A%20-%20Petya%20and%20Strings/solution.txt) |
 | 118A | [String Task](https://codeforces.com/contest/118/problem/A) | 1000 | [PyPy 3](https://github.com/sarvaiyameet267-tech/Codeforce/blob/HEAD/118/A%20-%20String%20Task/solution.txt) |
 | 141A | [Amusing Joke](https://codeforces.com/contest/141/problem/A) | 800 | [PyPy 3](https://github.com/sarvaiyameet267-tech/Codeforce/blob/HEAD/141/A%20-%20Amusing%20Joke/solution.txt) |
