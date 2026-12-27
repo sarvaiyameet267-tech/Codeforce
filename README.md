@@ -6,7 +6,7 @@
 
 | Total Problems | Topics |
 |---|---|
-| 57 | 11 |
+| 58 | 11 |
 
 ---
 
@@ -18,11 +18,11 @@
 - [constructive algorithms](#constructive-algorithms) (2)
 - [dp](#dp) (2)
 - [greedy](#greedy) (10)
-- [implementation](#implementation) (35)
+- [implementation](#implementation) (36)
 - [math](#math) (21)
 - [number theory](#number-theory) (3)
 - [sortings](#sortings) (6)
-- [strings](#strings) (13)
+- [strings](#strings) (14)
 
 ---
 
@@ -90,6 +90,7 @@
 | 110A | [Nearly Lucky Number](https://codeforces.com/contest/110/problem/A) | 800 | [PyPy 3](https://github.com/sarvaiyameet267-tech/Codeforce/blob/HEAD/110/A%20-%20Nearly%20Lucky%20Number/solution.txt) |
 | 112A | [Petya and Strings](https://codeforces.com/contest/112/problem/A) | 800 | [PyPy 3](https://github.com/sarvaiyameet267-tech/Codeforce/blob/HEAD/112/A%20-%20Petya%20and%20Strings/solution.txt) |
 | 118A | [String Task](https://codeforces.com/contest/118/problem/A) | 1000 | [PyPy 3](https://github.com/sarvaiyameet267-tech/Codeforce/blob/HEAD/118/A%20-%20String%20Task/solution.txt) |
+| 131A | [cAPS lOCK](https://codeforces.com/contest/131/problem/A) | 1000 | [PyPy 3](https://github.com/sarvaiyameet267-tech/Codeforce/blob/HEAD/131/A%20-%20cAPS%20lOCK/solution.txt) |
 | 141A | [Amusing Joke](https://codeforces.com/contest/141/problem/A) | 800 | [PyPy 3](https://github.com/sarvaiyameet267-tech/Codeforce/blob/HEAD/141/A%20-%20Amusing%20Joke/solution.txt) |
 | 158A | [Next Round](https://codeforces.com/contest/158/problem/A) | 800 | [PyPy 3](https://github.com/sarvaiyameet267-tech/Codeforce/blob/HEAD/158/A%20-%20Next%20Round/solution.txt) |
 | 236A | [Boy or Girl](https://codeforces.com/contest/236/problem/A) | 800 | [Python 3](https://github.com/sarvaiyameet267-tech/Codeforce/blob/HEAD/236/A%20-%20Boy%20or%20Girl/solution.py) |
@@ -176,6 +177,7 @@
 | 96A | [Football](https://codeforces.com/contest/96/problem/A) | 900 | [PyPy 3](https://github.com/sarvaiyameet267-tech/Codeforce/blob/HEAD/96/A%20-%20Football/solution.txt) |
 | 112A | [Petya and Strings](https://codeforces.com/contest/112/problem/A) | 800 | [PyPy 3](https://github.com/sarvaiyameet267-tech/Codeforce/blob/HEAD/112/A%20-%20Petya%20and%20Strings/solution.txt) |
 | 118A | [String Task](https://codeforces.com/contest/118/problem/A) | 1000 | [PyPy 3](https://github.com/sarvaiyameet267-tech/Codeforce/blob/HEAD/118/A%20-%20String%20Task/solution.txt) |
+| 131A | [cAPS lOCK](https://codeforces.com/contest/131/problem/A) | 1000 | [PyPy 3](https://github.com/sarvaiyameet267-tech/Codeforce/blob/HEAD/131/A%20-%20cAPS%20lOCK/solution.txt) |
 | 141A | [Amusing Joke](https://codeforces.com/contest/141/problem/A) | 800 | [PyPy 3](https://github.com/sarvaiyameet267-tech/Codeforce/blob/HEAD/141/A%20-%20Amusing%20Joke/solution.txt) |
 | 236A | [Boy or Girl](https://codeforces.com/contest/236/problem/A) | 800 | [Python 3](https://github.com/sarvaiyameet267-tech/Codeforce/blob/HEAD/236/A%20-%20Boy%20or%20Girl/solution.py) |
 | 281A | [Word Capitalization](https://codeforces.com/contest/281/problem/A) | 800 | [PyPy 3](https://github.com/sarvaiyameet267-tech/Codeforce/blob/HEAD/281/A%20-%20Word%20Capitalization/solution.txt) |
