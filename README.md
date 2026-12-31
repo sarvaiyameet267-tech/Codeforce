@@ -6,7 +6,7 @@
 
 | Total Problems | Topics |
 |---|---|
-| 63 | 12 |
+| 64 | 13 |
 
 ---
 
@@ -17,13 +17,14 @@
 - [bitmasks](#bitmasks) (1)
 - [brute force](#brute-force) (9)
 - [constructive algorithms](#constructive-algorithms) (2)
-- [dp](#dp) (2)
-- [greedy](#greedy) (12)
+- [dp](#dp) (3)
+- [greedy](#greedy) (13)
 - [implementation](#implementation) (37)
 - [math](#math) (23)
 - [number theory](#number-theory) (3)
 - [sortings](#sortings) (7)
 - [strings](#strings) (15)
+- [two pointers](#two-pointers) (1)
 
 ---
 
@@ -72,6 +73,7 @@
 |---|---------|------------|----------|
 | 580A | [Kefa and First Steps](https://codeforces.com/contest/580/problem/A) | 900 | [PyPy 3](https://github.com/sarvaiyameet267-tech/Codeforce/blob/HEAD/580/A%20-%20Kefa%20and%20First%20Steps/solution.txt) |
 | 996A | [Hit the Lottery](https://codeforces.com/contest/996/problem/A) | 800 | [PyPy 3](https://github.com/sarvaiyameet267-tech/Codeforce/blob/HEAD/996/A%20-%20Hit%20the%20Lottery/solution.txt) |
+| 1899C | [Yarik and Array](https://codeforces.com/contest/1899/problem/C) | 1100 | [PyPy 3](https://github.com/sarvaiyameet267-tech/Codeforce/blob/HEAD/1899/C%20-%20Yarik%20and%20Array/solution.txt) |
 
 ### greedy
 
@@ -87,6 +89,7 @@
 | 996A | [Hit the Lottery](https://codeforces.com/contest/996/problem/A) | 800 | [PyPy 3](https://github.com/sarvaiyameet267-tech/Codeforce/blob/HEAD/996/A%20-%20Hit%20the%20Lottery/solution.txt) |
 | 1360A | [Minimal Square](https://codeforces.com/contest/1360/problem/A) | 800 | [Python 3](https://github.com/sarvaiyameet267-tech/Codeforce/blob/HEAD/1360/A%20-%20Minimal%20Square/solution.py) |
 | 1360B | [Honest Coach](https://codeforces.com/contest/1360/problem/B) | 800 | [PyPy 3](https://github.com/sarvaiyameet267-tech/Codeforce/blob/HEAD/1360/B%20-%20Honest%20Coach/solution.txt) |
+| 1899C | [Yarik and Array](https://codeforces.com/contest/1899/problem/C) | 1100 | [PyPy 3](https://github.com/sarvaiyameet267-tech/Codeforce/blob/HEAD/1899/C%20-%20Yarik%20and%20Array/solution.txt) |
 | 1914C | [Quests](https://codeforces.com/contest/1914/problem/C) | 1100 | [PyPy 3](https://github.com/sarvaiyameet267-tech/Codeforce/blob/HEAD/1914/C%20-%20Quests/solution.txt) |
 | 2269A | [SauSaGe Bank](https://codeforces.com/contest/2269/problem/A) | 800 | [PyPy 3](https://github.com/sarvaiyameet267-tech/Codeforce/blob/HEAD/2269/A%20-%20SauSaGe%20Bank/solution.txt) |
 
@@ -199,6 +202,12 @@
 | 1703A | [YES or YES?](https://codeforces.com/contest/1703/problem/A) | 800 | [PyPy 3](https://github.com/sarvaiyameet267-tech/Codeforce/blob/HEAD/1703/A%20-%20YES%20or%20YES%3F/solution.txt) |
 | 1791A | [Codeforces Checking](https://codeforces.com/contest/1791/problem/A) | 800 | [Python 3](https://github.com/sarvaiyameet267-tech/Codeforce/blob/HEAD/1791/A%20-%20Codeforces%20Checking/solution.py) |
 | 1913B | [Swap and Delete](https://codeforces.com/contest/1913/problem/B) | 1000 | [PyPy 3](https://github.com/sarvaiyameet267-tech/Codeforce/blob/HEAD/1913/B%20-%20Swap%20and%20Delete/solution.txt) |
+
+### two pointers
+
+| # | Problem | Difficulty | Solution |
+|---|---------|------------|----------|
+| 1899C | [Yarik and Array](https://codeforces.com/contest/1899/problem/C) | 1100 | [PyPy 3](https://github.com/sarvaiyameet267-tech/Codeforce/blob/HEAD/1899/C%20-%20Yarik%20and%20Array/solution.txt) |
 
 ---
 
